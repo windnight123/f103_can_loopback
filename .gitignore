@@ -1,0 +1,30 @@
+# Build outputs
+MDK-ARM/*/
+MDK-ARM/DebugConfig/
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+*.o
+*.d
+*.axf
+*.bin
+*.hex
+*.map
+*.lst
+*.crf
+*.lnp
+*.dep
+*.build_log.htm
+*.bak
+*.bak_*
+*.uvguix.*
+# Logs and scratch
+*.log
+*.csv
+# Python
+__pycache__/
+*.pyc
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
